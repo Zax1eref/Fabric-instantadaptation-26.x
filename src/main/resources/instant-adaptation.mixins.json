@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "package": "net.anas.instantadaptation.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "FoodDataMixin",
+    "HollowStarMixin",
+    "LivingEntityMixin",
+    "PlayerMixin"
+  ],
+  "client": [
+    "client.FogRendererMixin",
+    "client.LevelExtractorMixin",
+    "client.LightmapRenderStateExtractorMixin",
+    "client.LocalPlayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

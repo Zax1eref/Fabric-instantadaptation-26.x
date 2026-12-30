@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "instant-adaptation",
+  "version": "${version}",
+  "name": "Instant Adaptation",
+  "description": "Whatever hurts or hinders you does so only once: damage, hunger, bad effects, infections, water, lava, cobwebs, darkness.",
+  "authors": ["Zax1eref"],
+  "license": "CC0-1.0",
+  "icon": "assets/instant-adaptation/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["net.anas.instantadaptation.InstantAdaptation"]
+  },
+  "mixins": ["instant-adaptation.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
